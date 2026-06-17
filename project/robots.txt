@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /supabase/
-
-Sitemap: https://nex-agency.vercel.app/sitemap.xml
